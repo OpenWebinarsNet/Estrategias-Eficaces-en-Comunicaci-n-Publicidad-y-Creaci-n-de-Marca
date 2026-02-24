@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>Estrategias Eficaces en Comunicación, Publicidad y Creación de Marca
+</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+        :root {
+            /* Paleta basada en el logo real */
+            --ow-purple-dark: #000917;   /* morado oscuro */
+            --ow-magenta:     #000917;   /* magenta principal */
+            --ow-rose-soft:   #000917;   /* fondo claro rosado */
+            --ow-text:        #111827;
+            --ow-muted:       #6b7280;
+            --ow-card:        #505F79;
+            --ow-card-border: #000917;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+            background: var(--ow-rose-soft);
+            color: var(--ow-text);
+        }
+
+        /* HERO CON GRADIENTE TIPO LOGO */
+        header {
+            background: radial-gradient(circle at top left, #000917 0%, #091B37 40%, #505F79 100%);
+            padding: 3rem 1.5rem 4rem;
+            color: #ffffff;
+        }
+
+        .hero-inner {
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        /* LOGO */
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            margin-bottom: 0.2rem;
+        }
+
+        .logo-img {
+            height: 120px;
+            width: 250px;
+            object-fit: contain;
+        }
+
+        .logo-text {
+            font-size: 1.35rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+        }
+
+        .hero-title {
+            font-size: clamp(2rem, 4vw, 2.7rem);
+            margin: 0 0 0.5rem;
+            font-weight: 700;
+        }
+
+        .hero-subtitle {
+            margin: 0;
+            font-size: 1rem;
+            opacity: 0.96;
+            max-width: 650px;
+        }
+
+        /* CONTENIDO PRINCIPAL */
+        .layout {
+            max-width: 960px;
+            margin: -2.5rem auto 3rem;
+            padding: 0 1.5rem;
+        }
+
+        .main-card {
+            background: var(--ow-card);
+            border-radius: 1rem;
+            padding: 1.6rem;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+            border: 1px solid var(--ow-card-border);
+        }
+
+        .section-title {
+            margin: 0 0 0.25rem;
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .section-sub {
+            margin: 0 0 1rem;
+            color: var(--ow-muted);
+            font-size: 0.9rem;
+        }
+
+        /* GRID */
+        .grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 1rem;
+        }
+
+        @media (min-width: 640px) {
+            .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+
+        /* TARJETAS */
+        .card {
+            background: var(--ow-card);
+            border-radius: 0.85rem;
+            padding: 1rem 1.15rem;
+            border: 1px solid var(--ow-card-border);
+            transition: 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            border-color: var(--ow-magenta);
+        }
+
+        .card-title {
+            margin: 0;
+            font-weight: 600;
+            font-size: 1rem;
+        }
+
+        .card-desc {
+            margin: 0.25rem 0 0.5rem;
+            font-size: 0.85rem;
+            color: var(--ow-muted);
+        }
+
+        .card-link a {
+            color: var(--ow-purple-dark);
+            text-decoration: none;
+            word-break: break-all;
+            font-size: 0.85rem;
+        }
+
+        .card-link a:hover {
+            color: var(--ow-magenta);
+            text-decoration: underline;
+        }
+
+        /* PILLS */
+        .pill {
+            display: inline-block;
+            background: rgba(9,30,66,0.12);
+            color: var(--ow-purple-dark);
+            padding: 0.15rem 0.55rem;
+            border-radius: 999px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            margin-bottom: 0.25rem;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.8rem;
+            color: var(--ow-muted);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="hero-inner">
+
+        <!-- LOGO REAL -->
+        <div class="logo">
+            <img src="assets/logOW-white.png" alt="OpenWebinars Logo" class="logo-img">
+        </div>
+
+        <h1 class="hero-title">Recursos de Estrategias Eficaces en Comunicación, Publicidad y Creación de Marca
+</h1>
+        <p class="hero-subtitle">
+            Documentación oficial y enlaces recomendados para el curso
+            <strong>Estrategias Eficaces en Comunicación, Publicidad y Creación de Marca.
+</strong>
+        </p>
+    </div>
+</header>
+
+<main class="layout">
+    <section class="main-card">
+
+        
+
+        <!-- DOCUMENTACIÓN -->
+        <h2 class="section-title" style="margin-top:2rem;">Material adicional</h2>
+        <p class="section-sub">Recursos que complementan los contenidos del curso.</p>
+
+        <div class="grid grid-1">
+
+            <div class="card">
+                <p class="pill">Manual práctico estrategias de comunicación</p>
+                <p class="section-sub">Manual para el alumnando.</p>
+                <p class="card-link">
+                    <a href="https://github.com/OpenWebinarsNet/Estrategias-Eficaces-en-Comunicaci-n-Publicidad-y-Creaci-n-de-Marca/blob/main/Manual%20Pr%C3%A1ctico%20%E2%80%93%20Estrategias%20Eficaces%20en%20Comunicaci%C3%B3n%2C%20Publicidad%20y%20Creaci%C3%B3n%20de%20Marca.pdf" target="_blank">
+                        → Descargar
+                    </a>
+                </p>
+            </div>
+
+                        <div class="card">
+                <p class="pill">GPT estratega en publicidad y marca</p>
+                <p class="section-sub">GPT creado para ayudar al alumnado en esta formación.</p>
+                <p class="card-link">
+                    <a href="https://chatgpt.com/g/g-68c851082d508191a92097fd73570c32-asesor-de-estrategias-de-publicidad" target="_blank">
+                        → Enlace
+                    </a>
+                </p>
+            </div>
+
+                        <div class="card">
+                <p class="pill">GPT Creador de reel viral</p>
+                <p class="section-sub">GPT creado para ayudar al alumnado en esta formación.</p>
+                <p class="card-link">
+                    <a href="https://chatgpt.com/g/g-686e24eb33f4819183cc1a5a5b4976f0-creador-de-reel-viral-by-colosal" target="_blank">
+                        → Enlace
+                    </a>
+                </p>
+            </div>
+
+                        <div class="card">
+                <p class="pill">GPT Asesor estratégico de Marketing</p>
+                <p class="section-sub">GPT creado para ayudar al alumnado en esta formación.</p>
+                <p class="card-link">
+                    <a href="https://chatgpt.com/g/g-68c0abea07008191b238ea22e0abdc9d-asesor-estrategico-de-marketing" target="_blank">
+                        → Enlace
+                    </a>
+                </p>
+            </div>
+
+                        <div class="card">
+                <p class="pill">GPT Post perfecto SEO+ Storytelling</p>
+                <p class="section-sub">GPT creado para ayudar al alumnado en esta formación.</p>
+                <p class="card-link">
+                    <a href="https://chatgpt.com/g/g-67dbd2f065908191a1f77fa4c9939a42-post-perfecto-seo-storytelling-by-monica" target="_blank">
+                        → Enlace
+                    </a>
+                </p>
+            </div>
+
+                        <div class="card">
+                <p class="pill">Manual de Prompts – Curso Estrategias Eficaces en Comunicación, Publicidad y Creación de Marca</p>
+                <p class="section-sub">Manual con ejemplos de Prompts usados en las actividades.</p>
+                <p class="card-link">
+                    <a href="https://github.com/OpenWebinarsNet/Estrategias-Eficaces-en-Comunicaci-n-Publicidad-y-Creaci-n-de-Marca/blob/main/Manual%20de%20Prompts%20%E2%80%93%20Estrategias%20Eficaces%20en%20Comunicaci%C3%B3n%2C%20Publicidad%20y%20Creaci%C3%B3n%20de%20Marca.pdf" target="_blank">
+                      → Descargar
+                    </a>
+                </p>
+            </div>
+
+                        
+
+            
+
+        </div>
+
+        <footer>
+            Recursos complementarios para el curso de OpenWebinars.
+        </footer>
+    </section>
+</main>
+
+</body>
+</html>
